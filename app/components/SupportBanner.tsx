@@ -10,7 +10,7 @@ export default function SupportBanner() {
         >
           <div className="flex-shrink-0 w-full md:w-1/3 flex justify-center items-center bg-purple-800 p-4 md:p-0">
             <img
-              src="https://tarsashazkezelokozpont.hu/wp-content/uploads/2025/09/logo_fent_nev_lila.png"
+              src="https://thkk.hu/assets/site-content/uploads/2025/09/cropped-logo_fent_nev_lila-192x192.png"
               alt="Társasházkezelő Központ logó"
               className="h-32 md:h-40 object-contain mx-auto"
               style={{ background: 'rgba(0,0,0,0.05)' }}
